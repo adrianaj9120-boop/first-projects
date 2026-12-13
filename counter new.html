@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 Id ="count">0</h1>
+    <button onclick="AddFour()">Add Four</button>
+    <button onclick="resetCount()">reset</button>
+    <script>
+        let number = 0;
+        function AddFour(){
+        number = number + 4;
+        document.getElementById("count").innerText = number;
+    }
+    function resetCount(){
+        number = 0;
+        document.getElementById("count").innerText = number;
+    }
+</script>
+</body>
+</html>

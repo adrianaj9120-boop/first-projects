@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #e8e2e2;
+        color: white;
+        text-align: center;
+        padding-top: 100px;
+      }
+      button {
+        font-size: 18px;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        background: #4f8cff;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="title">bonjour, I'm learning to code</h1>
+    <button onclick="changeText()">Click me</button>
+
+    <script>
+      function changeText() {
+        document.getElementById("title").innerText = "christ is king !";
+      }
+    </script>
+  </body>
+</html>
