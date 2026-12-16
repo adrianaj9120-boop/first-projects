@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="count">1</h1>
+    <button onclick="AddSix()">Add</button>
+    <button onclick="SubtractTwo()">Subtract</button>
+    <button onclick="resetCount()">reset</button>
+    
+<script>
+    let number = 1; 
+    function AddSix() {
+        number = number + 6;
+        document.getElementById("count").innerText = number;}
+        function SubtractTwo(){
+            number = number - 2;
+            document.getElementById("count").innerText = number;}
+            function resetCount(){
+            number = 0;
+            document.getElementById("count").innerText = number;
+        
+        }
+         </script>
+         </body>
+        </html>

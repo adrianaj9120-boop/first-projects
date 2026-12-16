@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+    <html>
+        <body>
+            <h1 id="countA">0</h1>
+            <h1 id="countB">0</h1>
+            <button onclick="resetAll()">Reset all</button>
+            <button onclick="AddSix()">A: Add</button>
+            <button onclick="subtractTwo()">A: subtract</button>
+            <button onclick="AddEight()">B: Add</button>
+            <button onclick="subtractFour()">B: subtract</button>
+        <script>
+        let numberA = 0;
+        let numberB = 0;
+         function resetAll() {
+            numberA = 0;
+            numberB = 0;
+            document.getElementById("countA").innerText = numberA;
+            document.getElementById("countB").innerText = numberB;
+         }
+         function AddSix(){
+         numberA = numberA + 6;
+         document.getElementById("countA").innerText = numberA;
+         }
+         function subtractTwo(){
+         numberA = numberA -2;
+         document.getElementById("countA").innerText = numberA;
+         }
+         function AddEight(){
+            numberB = numberB + 8;
+            document.getElementById("countB").innerText = numberB;
+         }
+         function subtractFour(){
+            numberB = numberB - 4;
+            document.getElementById("countB").innerText = numberB;
+         }
+        
+    </script>
+</body>
+</html>
