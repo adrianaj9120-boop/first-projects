@@ -1,0 +1,20 @@
+<!Doctype html>
+<html>
+    <body>
+        <h1> Tip Calculator</h1>
+        <input id = "bill" placeholder = "bill amount">
+        <input id = "tippercent" placeholder = "tip%">
+        <button onclick = "calculate()">calculate</button>
+        <h2 id = "result"></h2>
+        <script>
+            function calculate(){ 
+            let bill = Number (document.getElementById("bill").value);
+            let tippercent = Number(document.getElementById("tippercent").value);
+            let total = bill+(bill*tippercent/100);
+                document.getElementById("result").innerText=total;
+            }
+            </script>
+            </body>
+            </html>
+            
+   
