@@ -11,7 +11,7 @@ I'm learning web development. These are small projects I built from scratch with
 
 - [Counter](https://adrianaj9120-boop.github.io/first-projects/counter.html)
 - [To-Do List](https://adrianaj9120-boop.github.io/first-projects/todo.html)
-
+- [Tip Calculator](https://adrianaj9120-boop.github.io/first-projects/tip.html)
 ## What I'm learning
 
 HTML, CSS, JavaScript, Git and GitHub.
